@@ -1,0 +1,19 @@
+# Local env files
+.env
+backend/.env
+
+# Virtual env
+venv/
+
+# SQLite databases
+*.db
+backend/voicemail.db
+
+# Audio recordings
+*.wav
+backend/*.wav
+
+# Python cache
+__pycache__/
+backend/__pycache__/
+*.pyc
